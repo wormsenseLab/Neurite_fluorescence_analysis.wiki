@@ -10,4 +10,4 @@ We will use the image below as an example to illustrate how the code functions. 
 1. [Image pre-processing](https://github.com/wormsenseLab/Neurite_fluorescence_analysis/wiki/1.-Image-pre-processing) 
 2. [Creating/updating the metadata file](https://github.com/wormsenseLab/Neurite_fluorescence_analysis/wiki/2.-Creating-updating-the-metadata-file)
 3. [Details of the analysis methods used in the code](https://github.com/wormsenseLab/Neurite_fluorescence_analysis/wiki/3.-Details-of-the-analysis-methods-used-in-the-code)
-4. How to interpret the output files
+4. [How to interpret the output files](https://github.com/wormsenseLab/Neurite_fluorescence_analysis/wiki/4.-How-to-interpret-the-output-files)
