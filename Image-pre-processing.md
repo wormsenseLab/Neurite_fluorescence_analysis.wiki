@@ -1,4 +1,4 @@
-# Tracing the neurite to straighten it and save as a straightened and cropped image.
+## Tracing the neurite to straighten it and saving as a straightened and cropped image.
 
 
 * Open the raw image in Fiji/ImageJ and use the "Segmented Line" tool to trace the neuron as shown below. Always start tracing at the part of the neurite closest to the cell body and trace all the way to the distal end of the neurite. 
