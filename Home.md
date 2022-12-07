@@ -8,5 +8,6 @@ We will use the image below as an example to illustrate how the code functions. 
 
 ### This document contains the following sections:
 1. Image pre-processing
+2. Creating/updating the metadata file
 2. Details of the analysis methods used in the code
 3. How to interpret the output files
